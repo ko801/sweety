@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Heading */
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.col-8.offset-2 {
+  max-width: 700px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* Input fields */
+.form-control {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Button */
+.btn-success {
+  background-color: green;
+  border: none;
+  padding: 8px 20px;
+}
+
+.btn-success:hover {
+  background-color: darkgreen;
+}
+
+/* Links */
+a {
+  color: green;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+  .col-8.offset-2 {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .col-6.offset-3 {
+    width: 90%;
+  }
+}
