@@ -8,6 +8,7 @@ body {
   font-family: Arial, sans-serif;
   background-color: #f5f5f5;
 }
+
 h2 {
   color: #333;
   margin-bottom: 20px;
@@ -21,10 +22,12 @@ h2 {
   border: 1px solid #ddd;
   border-radius: 5px;
 }
+
 .form-control {
   padding: 10px;
   border: 1px solid #ccc;
 }
+
 .btn-success {
   background-color: green;
   border: none;
@@ -34,6 +37,7 @@ h2 {
 .btn-success:hover {
   background-color: darkgreen;
 }
+
 a {
   color: green;
   text-decoration: none;
@@ -42,6 +46,7 @@ a {
 a:hover {
   text-decoration: underline;
 }
+
 @media (max-width: 600px) {
   .col-8.offset-2 {
     width: 90%;
@@ -50,5 +55,100 @@ a:hover {
 
   .col-6.offset-3 {
     width: 90%;
+  }
+}
+
+.navbar a {
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  text-decoration: none;
+}
+
+.dashboard-card {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.dashboard-card h5 {
+  color: #555;
+  font-size: 16px;
+}
+
+.dashboard-card h3 {
+  color: darkgreen;
+  margin-top: 10px;
+}
+
+.dashboard-text {
+  color: #666;
+}
+
+.report-page {
+  padding-bottom: 30px;
+}
+
+.report-form {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+.report-section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.report-section h4 {
+  color: darkgreen;
+  margin-bottom: 10px;
+}
+
+.report-card {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  height: 100%;
+}
+
+.report-card p {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.report-card h3 {
+  color: darkgreen;
+  margin: 0;
+}
+
+.report-section table {
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .report-section {
+    padding: 12px;
+  }
+
+  .report-form {
+    padding: 15px;
+  }
+
+  .report-card {
+    padding: 10px;
+  }
+
+  .report-card h3 {
+    font-size: 20px;
   }
 }
