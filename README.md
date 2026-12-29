@@ -35,7 +35,7 @@ Users can create an account, log in, and save their daily glucose readings. They
 Clone the repository and open the project folder.
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/ko801/sweety.git
 cd sweety
 cd server
 npm install
@@ -48,9 +48,9 @@ PORT=5000
 DB_USER=postgres
 DB_HOST=localhost
 DB_NAME=sweety_db
-DB_PASSWORD=your_password
+DB_PASSWORD
 DB_PORT=5432
-JWT_SECRET=your_secret_key
+JWT_SECRET
 ```
 
 Create the `sweety_db` database in PostgreSQL and run the SQL commands from `schema.sql`.
